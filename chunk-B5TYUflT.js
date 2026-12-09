@@ -1,0 +1,1 @@
+import"./chunk-CyyB8VI8.js";import"./chunk-BdsX2-0f.js";import"./chunk-Cef4PFBO.js";import"./chunk-D4dOjOOE.js";import{t as w}from"./main-NEQT4PP7.js";var n=[{path:``,canActivate:[w],data:{permission:`notifications.view`,moduleId:`notifications`},loadComponent:()=>import(`./chunk-Co8fltAg2.js`).then(t=>t.NotificationsList)}];export{n as NOTIFICATIONS_ROUTES};
